@@ -24,10 +24,12 @@ Our plans and scheduling is added here as well.
 
 ### Sprint Planning
 `March 8`
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Read the project description + watch the video again  
+- [ ] Check your filled in Sprint 0 Template  
+- [ ] Set up a first meeting with your client (week 5)  
+- [ ] Discuss with your team what you might want to ask/talk about with your client  
+- [ ] Plan an interview with your client for next week (week 6)  
+- [ ] Make sure you understand the assessment of the PWE and FPR1 courses  
 
 `March 9, Standup 13:15 - 13:30 - with Loek`  
 _- [x] Invite Loek before March 8 - 16:00_
