@@ -11,7 +11,14 @@ Our plans and scheduling is added here as well.
 
 ***
 
-## Sprint 1: Laravel Week 3 & 4
+## Sprint 1: Laravel Week 3 & 4  
+### 👨‍🎓 Sprint Roles  
+* Team coach - Koen Hamstra  
+* Tracker - Anne van Heeren  
+* On-site customer 1 - Quinten van Hoegee  
+* On-site customer 2 - Sanyi Zeke  
+* Developer - Everyone 
+
 ### :triangular_flag_on_post: Sprint Goals
 - [x] 1. All team members have finished their homework up to assignment 4.28  
 - [x] 2. I have asked for help timely in order to achieve goal #1  
@@ -19,6 +26,13 @@ Our plans and scheduling is added here as well.
 ***
 
 ## Sprint 2: Laravel Week 5 & 6
+### 👨‍🎓 Sprint Roles  
+* Team coach - Anne van Heeren  
+* Tracker - Quinten van Hoegee  
+* On-site customer 1 - Koen Hamstra  
+* On-site customer 2 - Hao Guo  
+* Developer - Everyone  
+
 ### :triangular_flag_on_post: Sprint Goals
 - [ ] 1. As a team we have an elicitation plan  
 - [ ] 2. As a team we have executed all elicitations and have taken good minutes of the results.    
