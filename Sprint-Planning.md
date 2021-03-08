@@ -38,6 +38,11 @@ Our plans and scheduling is added here as well.
 `March 11, Standup 13:15 - 13:30 - with Jeffrey Sentjens`  
 - [x] Invite Jeffrey before March 11 - 16:00
 
+`March 15, Workshop Agile 13:00 - 14:15 - with Esther`
+- [ ] 
+
+
+
 
 ## Sprint 3
 Nothing yet
