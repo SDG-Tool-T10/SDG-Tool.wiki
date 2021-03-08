@@ -53,7 +53,7 @@ Our plans and scheduling is added here as well.
 
 **March 15**  
 - [ ] Workshop Agile 13:00 - 14:15 - with Esther  
-- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22) 
+- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22) - do it on your own before this workshop
 
 ***
  
