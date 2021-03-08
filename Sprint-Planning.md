@@ -23,3 +23,4 @@ Our plans and scheduling is added here as well.
 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
 ## Sprint 3
+Nothing yet
