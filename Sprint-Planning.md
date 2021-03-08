@@ -14,6 +14,7 @@ Our plans and scheduling is added here as well.
 1. All team members have finished their homework up to assignment 4.28  
 2. I have asked for help timely in order to achieve goal #1  
 3. I have offered my help to others in order for them to achieve goal #1  
+***
 
 ## Sprint 2: Laravel Week 5 & 6
 ### :triangular_flag_on_post: Sprint Goals
@@ -23,9 +24,7 @@ Our plans and scheduling is added here as well.
 - [ ] 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
 - [ ] 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
-***
-
-### Sprint Planning
+### 🎫 Sprint Planning
 **March 8**
 - [x] Read the project description + watch the video again  
 - [x] Check your filled in Sprint 0 Template  
