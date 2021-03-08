@@ -22,8 +22,11 @@ Our plans and scheduling is added here as well.
 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
+***
+
+
 ### Sprint Planning
-`March 8`
+**March 8**
 - [x] Read the project description + watch the video again  
 - [x] Check your filled in Sprint 0 Template  
 - [ ] Set up a first meeting with your client (week 5)  
@@ -31,14 +34,20 @@ Our plans and scheduling is added here as well.
 - [ ] Plan an interview with your client for next week (week 6)  
 - [x] Make sure you understand the assessment of the PWE and FPR1 courses  
 
-`March 9, Standup 13:15 - 13:30 - with Loek`  
+***
+
+
+**March 9, Standup 13:15 - 13:30 - with Loek  **
 - [x] Invite Loek before March 8 - 16:00
 
+***
 
-`March 11, Standup 13:15 - 13:30 - with Jeffrey Sentjens`  
+
+
+**March 11, Standup 13:15 - 13:30 - with Jeffrey Sentjens **   
 - [x] Invite Jeffrey before March 11 - 16:00
 
-`March 15, Workshop Agile 13:00 - 14:15 - with Esther`
+**March 15, Workshop Agile 13:00 - 14:15 - with Esther**  
 - [ ] 
 
 
