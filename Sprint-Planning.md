@@ -22,5 +22,7 @@ Our plans and scheduling is added here as well.
 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
+### Sprint Planning
+
 ## Sprint 3
 Nothing yet
