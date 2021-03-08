@@ -39,7 +39,12 @@ Our plans and scheduling is added here as well.
 
 **March 9**
 - [ ] Standup 13:15 - 13:30 - with Loek
-- [ ] Finish chapter 1 and 2 from the book if you haven't done so yet   
+- [ ] Finish chapter 1 and 2 from the book if you haven't done so yet  
+
+**March 10**  
+- [ ] Have read chapter 1 and 2 from the book  
+- [ ] Get to know your _domain_ as good as possible, use the book for inspiration on where to look!  
+- [ ] Should have the description of the system context based on the project briefing and your gained knowledge of the domain
 
 **March 11**    
 
