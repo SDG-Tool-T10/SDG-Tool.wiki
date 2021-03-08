@@ -4,19 +4,19 @@ All sprint goals and information regarding all sprints.
 Our plans and scheduling is added here as well.
 
 ## Sprint 0: Laravel Week 1 & 2
-### Sprint Goals  
+### :triangular_flag_on_post: Sprint Goals     
 1. All team members have finished their homework up to assignment 2.34  
 2. I have notified my team timely when I realized I could not achieve goal #1  
 3. I have offered my help to others in order for them to achieve goal #1  
 
 ## Sprint 1: Laravel Week 3 & 4
-### Sprint Goals
+### :triangular_flag_on_post: Sprint Goals
 1. All team members have finished their homework up to assignment 4.28  
 2. I have asked for help timely in order to achieve goal #1  
 3. I have offered my help to others in order for them to achieve goal #1  
 
 ## Sprint 2: Laravel Week 5 & 6
-### Sprint Goals
+### :triangular_flag_on_post: Sprint Goals
 1. As a team we have an elicitation plan  
 2. As a team we have executed all elicitations and have taken good minutes of the results.    
 3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
