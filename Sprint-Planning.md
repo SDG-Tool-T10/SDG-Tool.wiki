@@ -1,1 +1,7 @@
-sprint planning
+# Sprint Planning
+
+## Sprint 0
+
+## Sprint 1
+
+## Sprint 2
