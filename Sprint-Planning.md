@@ -1,4 +1,6 @@
-# Sprint Planning
+# Sprint Planning :
+[![Up to Date](https://github.com/ikatyang/emoji-cheat-sheet/workflows/Up%20to%20Date/badge.svg)](https://github.com/ikatyang/emoji-cheat-sheet/actions?query=workflow%3A%22Up+to+Date%22)
+
 All sprint goals and information regarding all sprints.
 Our plans and scheduling is added here as well.
 
