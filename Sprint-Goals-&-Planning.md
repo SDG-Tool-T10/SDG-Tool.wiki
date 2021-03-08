@@ -55,7 +55,7 @@ Our plans and scheduling is added here as well.
 - [ ] Standup 13:15 - 13:30 - with Loek
 - [ ] Finish chapter 1 and 2 from the book if you haven't done so yet  
 - [ ] Get to know your _domain_ as good as possible, use the book for inspiration on where to look!  
-- [ ] Should have the description of the system context based on the project briefing and your gained knowledge of the domain  
+- [ ] Make a start with describing the system context based on the project briefing and your gained knowledge of the domain  
 - [ ] Discuss with your team what you might want to ask/talk about with your client  
 
 
