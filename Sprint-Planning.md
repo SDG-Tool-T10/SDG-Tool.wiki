@@ -34,22 +34,25 @@ Our plans and scheduling is added here as well.
 - [ ] Discuss with your team what you might want to ask/talk about with your client  
 - [ ] Plan an interview with your client for next week (week 6)  
 - [x] Make sure you understand the assessment of the PWE and FPR1 courses  
+- [x] Get started on reading chapter 1 and 2 from the book  
+- [x] Invite Loek before March 8 - 16:00 for the standup March 9 
+- [x] Invite Jeffrey before March 10 - 16:00 for the standup on March 11   
 
 ***
 
-
-**March 9, Standup 13:15 - 13:30 - with Loek**
-- [x] Invite Loek before March 8 - 16:00
+**March 9**
+- [ ] Standup 13:15 - 13:30 - with Loek
+- [ ] Finish chapter 1 and 2 from the book if you haven't done so yet   
 
 ***
 
+**March 11**    
 
+- [ ] Standup 13:15 - 13:30 - with Jeffrey Sentjens
 
-**March 11, Standup 13:15 - 13:30 - with Jeffrey Sentjens**   
-- [x] Invite Jeffrey before March 11 - 16:00
-
-**March 15, Workshop Agile 13:00 - 14:15 - with Esther**  
-- [ ] 
+**March 15**  
+- [ ] Workshop Agile 13:00 - 14:15 - with Esther  
+- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22)  
 
 
 
