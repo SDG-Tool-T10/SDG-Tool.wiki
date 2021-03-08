@@ -25,7 +25,6 @@ Our plans and scheduling is added here as well.
 
 ***
 
-
 ### Sprint Planning
 **March 8**
 - [x] Read the project description + watch the video again  
@@ -48,14 +47,16 @@ Our plans and scheduling is added here as well.
 
 **March 11**    
 
-- [ ] Standup 13:15 - 13:30 - with Jeffrey Sentjens
+- [ ] Standup 13:15 - 13:30 - with Jeffrey Sentjens  
+
+***
+
 
 **March 15**  
 - [ ] Workshop Agile 13:00 - 14:15 - with Esther  
-- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22)  
+- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22) 
 
-
-
-
+***
+ 
 ## Sprint 3
 Nothing yet
