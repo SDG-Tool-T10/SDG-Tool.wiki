@@ -37,7 +37,7 @@ Our plans and scheduling is added here as well.
 ***
 
 
-**March 9, Standup 13:15 - 13:30 - with Loek  **
+**March 9, Standup 13:15 - 13:30 - with Loek**
 - [x] Invite Loek before March 8 - 16:00
 
 ***
