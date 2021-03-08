@@ -16,7 +16,7 @@ Our plans and scheduling is added here as well.
 2. I have asked for help timely in order to achieve goal #1  
 3. I have offered my help to others in order for them to achieve goal #1  
 
-## Sprint 2
+## Sprint 2: Laravel Week 5 & 6
 ### Sprint Goals
 1. As a team we have an elicitation plan  
 2. As a team we have executed all elicitations and have taken good minutes of the results.    
