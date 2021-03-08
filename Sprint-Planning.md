@@ -24,5 +24,6 @@ Our plans and scheduling is added here as well.
 
 ### Sprint Planning
 
+
 ## Sprint 3
 Nothing yet
