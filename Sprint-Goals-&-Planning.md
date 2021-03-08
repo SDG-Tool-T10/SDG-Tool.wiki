@@ -45,7 +45,6 @@ Our plans and scheduling is added here as well.
 - [x] Read the project description + watch the [video](https://learn.hz.nl/mod/page/view.php?id=237795) again  
 - [x] Check your filled in Sprint 0 Template  
 - [x] Set up a first meeting with your client (week 5)  
-- [ ] Discuss with your team what you might want to ask/talk about with your client  
 - [x] Plan an interview with your client for next week (week 6)  
 - [x] Make sure you understand the assessment of the [PWE](https://learn.hz.nl/course/view.php?id=17532#section-5) and [FPR1](https://learn.hz.nl/course/view.php?id=17532#section-7) courses  
 - [x] Get started on reading chapter 1 and 2 from the book  
@@ -57,6 +56,8 @@ Our plans and scheduling is added here as well.
 - [ ] Finish chapter 1 and 2 from the book if you haven't done so yet  
 - [ ] Get to know your _domain_ as good as possible, use the book for inspiration on where to look!  
 - [ ] Should have the description of the system context based on the project briefing and your gained knowledge of the domain  
+- [ ] Discuss with your team what you might want to ask/talk about with your client  
+
 
 
 **March 10**  
