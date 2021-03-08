@@ -23,7 +23,12 @@ Our plans and scheduling is added here as well.
 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
 ### Sprint Planning
-March 9, Standup 13:15 - 13:30 - with Loek
+`March 9, Standup 13:15 - 13:30 - with Loek`  
+_- [x] Invite Loek before March 8 - 16:00_
+
+
+`March 11, Standup 13:15 - 13:30 - with Jeffrey Sentjens`  
+_- [x]Invite Jeffrey before March 11 - 16:00_
 
 
 ## Sprint 3
