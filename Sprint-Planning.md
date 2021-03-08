@@ -37,8 +37,6 @@ Our plans and scheduling is added here as well.
 - [x] Invite Loek before March 8 - 16:00 for the standup March 9 
 - [x] Invite Jeffrey before March 10 - 16:00 for the standup on March 11   
 
-***
-
 **March 9**
 - [ ] Standup 13:15 - 13:30 - with Loek
 - [ ] Finish chapter 1 and 2 from the book if you haven't done so yet   
