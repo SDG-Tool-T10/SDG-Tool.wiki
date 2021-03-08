@@ -8,9 +8,9 @@
 * Alex Doerfer - [AlexGit123](https://github.com/AlexGit123)
 * Anne van Heeren - [AnnevanHeeren](https://github.com/AnnevanHeeren)
 * Hao Guo - [Koreyoshi159](https://github.com/Koreyoshi159)
-* Koen Hamstra - 
+* Koen Hamstra - [koenhamstra](https://github.com/koenhamstra)
 * Quinten van Hoegee - [awqfrxx](https://github.com/awqfrxx)
-* Sanyi Zeke - 
+* Sanyi Zeke - [Sanyi0001](https://github.com/Sanyi0001)
 
 ***
 
