@@ -28,12 +28,12 @@ Our plans and scheduling is added here as well.
 
 ### 🎫 Sprint Planning
 **March 8**
-- [x] Read the project description + watch the video again  
+- [x] Read the project description + watch the [video](https://learn.hz.nl/mod/page/view.php?id=237795) again  
 - [x] Check your filled in Sprint 0 Template  
 - [ ] Set up a first meeting with your client (week 5)  
 - [ ] Discuss with your team what you might want to ask/talk about with your client  
 - [ ] Plan an interview with your client for next week (week 6)  
-- [x] Make sure you understand the assessment of the PWE and FPR1 courses  
+- [x] Make sure you understand the assessment of the [PWE](https://learn.hz.nl/course/view.php?id=17532#section-5) and [FPR1](https://learn.hz.nl/course/view.php?id=17532#section-7) courses  
 - [x] Get started on reading chapter 1 and 2 from the book  
 - [x] Invite Loek before March 8 - 16:00 for the standup March 9 
 - [x] Invite Jeffrey before March 10 - 16:00 for the standup on March 11   
