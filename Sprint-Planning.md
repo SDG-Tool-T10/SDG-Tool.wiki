@@ -15,5 +15,11 @@ Our plans and scheduling is added here as well.
 3. I have offered my help to others in order for them to achieve goal #1  
 
 ## Sprint 2
+### Sprint Goals
+1. As a team we have an elicitation plan  
+2. As a team we have executed all elicitations and have taken good minutes of the results.    
+3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
+4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
+5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
 ## Sprint 3
