@@ -78,17 +78,16 @@ Our plans and scheduling is added here as well.
 
 ***
  
-## Sprint 3
+## Sprint 3: Laravel Week 7 & 8
 ### 👨‍🎓 Sprint Roles  
-* Team coach - Anne van Heeren  
-* Tracker - Quinten van Hoegee  
-* On-site customer 1 - Koen Hamstra  
-* On-site customer 2 - Hao Guo  
-* Developer - Everyone  
+* Team coach - Quinten van Hoegee 
+* Tracker - Sanyi Zeke
+* On-site customer 1 - Anne van Heeren   
+* On-site customer 2 - Alex Doerfer  
+* Developer - Everyone
 
 ### :triangular_flag_on_post: Sprint Goals
-- [ ] 1. As a team we have an elicitation plan  
-- [ ] 2. As a team we have executed all elicitations and have taken good minutes of the results.    
-- [ ] 3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
-- [ ] 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
-- [ ] 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system 
+- [ ] 1. The team has a validated and prioritized list of requirements  
+- [ ] 2. Each team member has added a feature (eg CRUD module) to the project via a pull request  
+- [ ] 3. The team is able to provide a good status update and keep it up to date
+- [ ] 4. The team has documented the SOLL situation of the business process to be improved  
