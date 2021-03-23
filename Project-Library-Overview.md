@@ -10,29 +10,17 @@
 * Feedback from PSK Agile - 
 * PSK2 Script retrospective for students - 
 
-# Stakeholders 
+# Stakeholders - Contains documents with relevant information in regards to the stakeholder
 
 * First meeting (notes - 22/3/21) - 
 * SDG Interview Questions 
-* SDG 
+* SDG-Goals from sdgNederland 
+* SDG-Tool Research 
 
-# Workshops
+# Workshops - Contains documents in regards to workshops
+
+* Questions Workshop 
+* Workshop information (2/2/21) 
  
-Agile Roles on PSK Level - This document describes the different individual roles for the Sprints
-
-Blok 3 TemplateRiscMT 
-
-Case Study
 
 
-Questions Workshop 
-
-Requirements Report 
-
-SDG Interview Questions 
-
-SDG-Tool Research 
-
-Sprint 0 Template 
-
-Workshop information 
