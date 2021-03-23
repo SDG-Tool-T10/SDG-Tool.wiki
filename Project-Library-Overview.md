@@ -22,5 +22,11 @@
 * Questions Workshop 
 * Workshop information (2/2/21) 
  
+# Other 
 
+* Agile Roles 
+* Case Study
+* Requirements Report Template 
+* Sprint 0 Template 
+* Sprint 3 Risk
 
