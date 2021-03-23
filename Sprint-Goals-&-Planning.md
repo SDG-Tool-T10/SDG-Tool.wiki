@@ -78,7 +78,7 @@ Our plans and scheduling is added here as well.
 
 ***
  
-## Sprint 3: Laravel Week 7 & 8
+## Current👉 Sprint 3: Laravel Week 7 & 8
 ### 👨‍🎓 Sprint Roles  
 * Team coach - Quinten van Hoegee 
 * Tracker - Sanyi Zeke
