@@ -97,4 +97,4 @@ Our plans and scheduling is added here as well.
 - [x] Interview with Joeri Versluis at 13:30
 
 **March 23**
-- [x] Standup 13:15 - 13:30 with Greg
+- [x] Standup 13:15 - 13:30 - with Greg
