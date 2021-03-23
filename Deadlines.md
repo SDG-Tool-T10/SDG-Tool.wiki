@@ -1,4 +1,4 @@
-- [x] Take Home Exam - March 3rd
+- [x] Take Home Exam - March 5th
 - [x] Summative Retro - March 19th
 - [ ] Hand in Concept Risk Analysis - March 19th
 - [ ] Demo Joeri ready - March 31st
