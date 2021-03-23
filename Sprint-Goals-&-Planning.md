@@ -91,6 +91,15 @@ Our plans and scheduling is added here as well.
 - [ ] 2. Each team member has added a feature (eg CRUD module) to the project via a pull request  
 - [ ] 3. The team is able to provide a good status update and keep it up to date
 - [ ] 4. The team has documented the SOLL situation of the business process to be improved  
+- [ ] 5. Team roles (PSK goals):
+
+5.1. As On Site Customer, I have communicated well with the client
+
+5.2. As Tracker, I have organized a sprint planning meeting to make sure that the team knows what to do this sprint
+
+5.3. As Team Coach, I have organized daily standups AND at least 1 team building activity
+
+5.4 As Developer, I have made sure that the team achieved all the sprint goals. When I noticed that the team wouldn't be able to, I have notified the team of this so that the risk management planning could be used.
 
 ### 🎫 Sprint Planning
 **March 22**
