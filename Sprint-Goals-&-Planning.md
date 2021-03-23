@@ -98,3 +98,6 @@ Our plans and scheduling is added here as well.
 
 **March 23**
 - [x] Standup 13:15 - 13:30 - with Greg
+
+**March 24**
+- [x] Read chapter 4.2, 5 & 6 from the book
