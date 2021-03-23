@@ -1,5 +1,6 @@
 - [x] Take Home Exam - March 3rd
 - [x] Summative Retro - March 19th
+- [ ] Hand in Concept Risk Analysis - March 19th
 - [ ] Demo Joeri ready - March 31st
 - [ ] Hand in PWE Portfolio - April 5th
 - [ ] Hand in Requirements Report - April 5th
