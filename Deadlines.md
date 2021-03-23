@@ -1,2 +1,2 @@
-- [ ] Demo Joeri ready
-- [ ] End of Quartile 3 (Hand in: source code, documentation, and other files)
+- [ ] Demo Joeri ready - March 31st
+- [ ] End of Quartile 3 (Hand in: source code, documentation, and other files) - April 5th
