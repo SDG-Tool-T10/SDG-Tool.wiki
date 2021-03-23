@@ -34,11 +34,11 @@ Our plans and scheduling is added here as well.
 * Developer - Everyone  
 
 ### :triangular_flag_on_post: Sprint Goals
-- [ ] 1. As a team we have an elicitation plan  
-- [ ] 2. As a team we have executed all elicitations and have taken good minutes of the results.    
-- [ ] 3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
-- [ ] 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
-- [ ] 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
+- [x] 1. As a team we have an elicitation plan  
+- [x] 2. As a team we have executed all elicitations and have taken good minutes of the results.    
+- [x] 3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
+- [x] 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
+- [x] 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
 ### 🎫 Sprint Planning
 **March 8**
@@ -54,27 +54,27 @@ Our plans and scheduling is added here as well.
 
 
 **March 9**
-- [ ] Standup 13:15 - 13:30 - with Loek
-- [ ] Finish chapter 1 and 2 from the book if you haven't done so yet  
-- [ ] Get to know your _domain_ as good as possible, use the book for inspiration on where to look!  
-- [ ] Make a start with describing the system context based on the project briefing and your gained knowledge of the domain  
-- [ ] Discuss with your team what you might want to ask/talk about with your client  
+- [x] Standup 13:15 - 13:30 - with Loek
+- [x] Finish chapter 1 and 2 from the book if you haven't done so yet  
+- [x] Get to know your _domain_ as good as possible, use the book for inspiration on where to look!  
+- [x] Make a start with describing the system context based on the project briefing and your gained knowledge of the domain  
+- [x] Discuss with your team what you might want to ask/talk about with your client  
 
 
 
 **March 10**  
-- [ ] Must have read chapter 1 and 2 from the book by now!  
+- [x] Must have read chapter 1 and 2 from the book by now!  
 
 **March 11**    
-- [ ] Standup 13:15 - 13:30 - with Jeffrey Sentjens  
+- [x] Standup 13:15 - 13:30 - with Jeffrey Sentjens  
 
 **March 15**  
-- [ ] Workshop Agile 13:00 - 14:15 - with Esther  
-- [ ] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22) - do it on your own before this workshop  
-- [ ] Invite Leon before March 15 - 16:00 for the standup on March 16
+- [x] Workshop Agile 13:00 - 14:15 - with Esther  
+- [x] Prepare for the workshop by doing assignments 1, 2 and 3, which can be found [here](https://learn.hz.nl/course/view.php?id=17532#section-22) - do it on your own before this workshop  
+- [x] Invite Leon before March 15 - 16:00 for the standup on March 16
 
 **March 16**  
-- [ ] Standup 13:15 - 13:30 - with Leon de Kraker
+- [x] Standup 13:15 - 13:30 - with Leon de Kraker
 
 ***
  
@@ -91,3 +91,7 @@ Our plans and scheduling is added here as well.
 - [ ] 2. Each team member has added a feature (eg CRUD module) to the project via a pull request  
 - [ ] 3. The team is able to provide a good status update and keep it up to date
 - [ ] 4. The team has documented the SOLL situation of the business process to be improved  
+
+### 🎫 Sprint Planning
+**March 22**
+- [x] Interview with Joeri Versluis at 13:30
