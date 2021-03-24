@@ -101,9 +101,23 @@ Our plans and scheduling is added here as well.
 ### 🎫 Sprint Planning
 **March 22**
 - [x] Interview with Joeri Versluis at 13:30
+- [x] Agile with Esther 14.30-15.45 (Teamcoach only)
 
 **March 23**
 - [x] Standup 13:15 - 13:30 - with Greg
+- [x] Agile with Esther 15.30-16.45 (Developers only)
 
 **March 24**
 - [x] Read chapter 4.2, 5 & 6 from the book
+
+**March 25**
+- [x] Standup 13:15 - 13:30 - with Martin de Smit
+
+**March 29**
+- [x] Agile with Esther 14.30-15.45 (OnSite Customer only)
+
+**March 30**
+- [x] Agile with Esther 15.30-16.45 (Tracker only)
+
+**April 1**
+- [x] Retro 14.30-15.30
