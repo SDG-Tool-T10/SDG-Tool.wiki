@@ -113,6 +113,9 @@ Our plans and scheduling is added here as well.
 **March 25**
 - [x] Standup 13:15 - 13:30 - with Martin de Smit
 
+**March 26**
+- [x] Feedback Userstories 10:30-11:30
+
 **March 29**
 - [x] Agile with Esther 14.30-15.45 (OnSite Customer only)
 
