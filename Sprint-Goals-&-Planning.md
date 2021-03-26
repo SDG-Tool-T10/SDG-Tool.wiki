@@ -90,7 +90,7 @@ Our plans and scheduling is added here as well.
 - [ ] 1. The team has a validated and prioritized list of requirements  
 - [ ] 2. Each team member has added a feature (eg CRUD module) to the project via a pull request  
 - [ ] 3. The team is able to provide a good status update and keep it up to date
-- [ ] 4. The team has documented the SOLL situation of the business process to be improved  
+- [ ] 4. ~~The team has documented the SOLL situation of the business process to be improved~~
 - [ ] 5. Team roles (PSK goals):
 
 * 5.1. As On Site Customer, I have communicated well with the client
