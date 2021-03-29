@@ -120,7 +120,12 @@ Our plans and scheduling is added here as well.
 - [x] Agile with Esther 14.30-15.45 (OnSite Customer only)
 
 **March 30**
+- [x] Standup 13:15 - 13:30 - with Loek
 - [x] Agile with Esther 15.30-16.45 (Tracker only)
+
+**March 31**
+- [x] SDG Tool Prototype Demo 13:00 - 13:30 - with Joeri Versluis
+
 
 **April 1**
 - [x] Retro 14.30-15.30
