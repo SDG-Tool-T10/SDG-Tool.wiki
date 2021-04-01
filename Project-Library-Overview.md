@@ -30,4 +30,4 @@
 * Sprint 0 Template - Assigning the team their first roles, defining who the client is, and what type of application is expected of us 
 * Sprint 3 Risk - Risk management describing possible risk that may jeopardize the project as we move forward 
 
-[Project Library Overview](https://myhz.sharepoint.com/teams/SDG-Tool-Project/Shared%20Documents/Forms/AllItems.aspx)
+[Project Library](https://myhz.sharepoint.com/teams/SDG-Tool-Project/Shared%20Documents/Forms/AllItems.aspx)
