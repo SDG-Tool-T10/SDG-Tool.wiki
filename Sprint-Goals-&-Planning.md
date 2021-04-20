@@ -129,3 +129,19 @@ Our plans and scheduling is added here as well.
 
 **April 1**
 - [x] Retro 14.30-15.30
+
+## Sprint 4: Laravel Week 1 & 2
+
+### 👨‍🎓 Sprint Roles  
+* Team coach - Alex Doerfer
+* Tracker - Koen Hamstra
+* On-site customer 1 - Quinten van Hoegee  
+* On-site customer 2 - Sanyi Zeke
+* Developer - Everyone
+
+### :triangular_flag_on_post: Sprint Goals     
+- [x] 1. all teammembers have at least finished 2 assignments from Framework Development 2.
+- [x] 2. Improve quality of existing code and other Technical Work.
+- [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
+
+***
