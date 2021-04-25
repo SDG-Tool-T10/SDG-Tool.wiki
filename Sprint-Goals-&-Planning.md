@@ -144,4 +144,10 @@ Our plans and scheduling is added here as well.
 - [x] 2. Improve quality of existing code and other Technical Work.
 - [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
 
-***
+### 🎫 Sprint Planning
+
+**April 29**
+- [x] SDG Demo for Joeri Versluis at 13:30
+
+**April 30**
+-[x] Retrospective at 10.30
