@@ -195,7 +195,7 @@ Our plans and scheduling is added here as well.
 - [x] ProjectWork till 12.00
 - [x] SDG Demo for Joeri Versluis at 13:30
 
-**April 30**
+**May 14**
 - [x] Retrospective at 10.30
 - [x] ProjectWork till 14.30
 - [x] Individual work form 14.30
