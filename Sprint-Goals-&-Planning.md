@@ -183,6 +183,7 @@ Our plans and scheduling is added here as well.
 
 **May 10**
 - [x] Work on Project
+- [x] Invite client for meeting 
 
 **May 11**
 - [x] Individual work
