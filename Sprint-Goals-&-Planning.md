@@ -176,8 +176,8 @@ Our plans and scheduling is added here as well.
 
 ### :triangular_flag_on_post: Sprint Goals     
 - [x] 1. All teammembers have at least finished 2 more assignments from Framework Development 2.
-- [x] 2. Improve quality of existing code and other Technical Work.
-- [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
+- [x] 2. Dicuss each role and their responsibilites amongst the team.
+- [x] 3. Clearly divide the project work and indivudal work for this Sprint.
 
 ### 🎫 Sprint Planning
 
