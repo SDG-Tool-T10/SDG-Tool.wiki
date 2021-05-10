@@ -164,3 +164,38 @@ Our plans and scheduling is added here as well.
 - [x] Retrospective at 10.30
 - [x] ProjectWork till 14.30
 - [x] Individual work form 14.30
+
+## Sprint 5: Laravel Week 1 & 2
+
+### 👨‍🎓 Sprint Roles  
+* Team coach - Koen Hamstra
+* Tracker - Alex Doerfer
+* On-site customer 1 - Hao Guo  
+* On-site customer 2 - Anne van Heeren
+* Developer - Everyone
+
+### :triangular_flag_on_post: Sprint Goals     
+- [x] 1. all teammembers have at least finished 2 assignments from Framework Development 2.
+- [x] 2. Improve quality of existing code and other Technical Work.
+- [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
+
+### 🎫 Sprint Planning
+
+**May 10**
+- [x] Work on Project
+
+**May 11**
+- [x] Individual work
+
+**May 12**
+- [x] ProjectWork till 14.30
+- [x] Individual work from 14.30
+
+**May 13**
+- [x] ProjectWork till 12.00
+- [x] SDG Demo for Joeri Versluis at 13:30
+
+**April 30**
+- [x] Retrospective at 10.30
+- [x] ProjectWork till 14.30
+- [x] Individual work form 14.30
