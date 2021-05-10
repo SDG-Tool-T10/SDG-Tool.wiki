@@ -182,21 +182,22 @@ Our plans and scheduling is added here as well.
 ### 🎫 Sprint Planning
 
 **May 10**
-- [x] Work on Project
-- [x] Invite client for meeting to discuss application layout
+- [x] Lecture/Status update 14.30
 
 **May 11**
 - [x] Lecture 10.30
+- [x] Projectwork after Lecture (if needed)
 - [x] Daily Standup 13.15
+- [x] Individual work from 16.00
+- [x] Invite client for meeting to discuss application layout and other requirements
 
 **May 12**
+- [x] Lecture 9.00
 - [x] ProjectWork till 14.30
 - [x] Individual work from 14.30
 
 **May 13**
-- [x] ProjectWork till 12.00
+- [x] HOLIDAY
 
 **May 14**
-- [x] Retrospective at 10.30
-- [x] ProjectWork till 14.30
-- [x] Individual work form 14.30
+- [x] HOLIDAY
