@@ -186,7 +186,8 @@ Our plans and scheduling is added here as well.
 - [x] Invite client for meeting to discuss application layout
 
 **May 11**
-- [x] Individual work
+- [x] Lecture 10.30
+- [x] Daily Standup 13.15
 
 **May 12**
 - [x] ProjectWork till 14.30
@@ -194,7 +195,6 @@ Our plans and scheduling is added here as well.
 
 **May 13**
 - [x] ProjectWork till 12.00
-- [x] SDG Demo for Joeri Versluis at 13:30
 
 **May 14**
 - [x] Retrospective at 10.30
