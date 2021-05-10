@@ -175,7 +175,7 @@ Our plans and scheduling is added here as well.
 * Developer - Everyone
 
 ### :triangular_flag_on_post: Sprint Goals     
-- [x] 1. all teammembers have at least finished 2 assignments from Framework Development 2.
+- [x] 1. All teammembers have at least finished 2 more assignments from Framework Development 2.
 - [x] 2. Improve quality of existing code and other Technical Work.
 - [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
 
