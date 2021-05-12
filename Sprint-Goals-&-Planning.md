@@ -193,8 +193,8 @@ Our plans and scheduling is added here as well.
 
 **May 12**
 - [x] Lecture 9.00
-- [x] ProjectWork till 14.30
-- [x] Individual work from 14.30
+- [x] ProjectWork till 16.00
+
 
 **May 13**
 - [x] HOLIDAY
