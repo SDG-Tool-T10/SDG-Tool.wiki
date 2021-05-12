@@ -201,3 +201,31 @@ Our plans and scheduling is added here as well.
 
 **May 14**
 - [x] HOLIDAY
+
+### 🎫 Sprint Planning
+
+**May 17**
+- [x] Lecture 9.00
+- [x] Project work 9.00
+
+**May 18**
+- [x] Lecture 9.00
+- [x] Daily Standup 13.15
+- [x] Lecture 14.00 - 15.15
+
+**May 19**
+- [x] Lecture 9.00 - 12.00
+- [x] Invidual Assignments - 13.00
+- [x] Prepare Presentation for Frans 
+
+
+**May 20**
+- [x] Project work 9.00 - 12.00 
+- [x] Presentation with Frans 13.15 - 13.45 
+- [x] Lecture 14.30 - 16.00
+
+**May 21**
+- [x] Block Support 9.00
+- [x] Retrospective 10.30
+- [x] Individual Assignments  
+
