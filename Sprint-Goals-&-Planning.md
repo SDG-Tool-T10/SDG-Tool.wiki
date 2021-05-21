@@ -175,7 +175,7 @@ Our plans and scheduling is added here as well.
 * Developer - Everyone
 
 ### :triangular_flag_on_post: Sprint Goals     
-- [x] 1. All teammembers have at least finished 2 more assignments from Framework Development 2.
+- [x] 1. All team members have at least finished 2 more assignments from Framework Development 2.
 - [x] 2. Dicuss each role and their responsibilites amongst the team.
 - [x] 3. Clearly divide the project work and indivudal work for this Sprint.
 
@@ -229,3 +229,19 @@ Our plans and scheduling is added here as well.
 - [x] Retrospective 10.30
 - [x] Individual Assignments  
 
+
+## Sprint 6: Laravel Week 1 & 2
+
+### 👨‍🎓 Sprint Roles  
+* Team coach - Hao Guo
+* Tracker - Anne van Heeren
+* On-site customer 1 - Sanyi Zeke 
+* On-site customer 2 - Koen Hamstra
+* Developer - Quinten van Hoegee and Alex Doerfer
+
+### :triangular_flag_on_post: Sprint Goals     
+- [x] 1. All team members have finished at least 6 assignments from Framework Development 2.
+- [x] 2. The team has finished at least 3 high priority user stories.
+- [x] 3. Improve quality of existing code and other Technical Work.
+
+### 🎫 Sprint Planning
