@@ -248,3 +248,6 @@ Our plans and scheduling is added here as well.
 
 **May 25**
 - [x] Project work 1.15
+
+**May 26**
+- [] Project work 9.00
