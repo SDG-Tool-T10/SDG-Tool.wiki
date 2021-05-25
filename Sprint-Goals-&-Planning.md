@@ -245,3 +245,6 @@ Our plans and scheduling is added here as well.
 - [x] 3. Improve quality of existing code and other Technical Work.
 
 ### 🎫 Sprint Planning
+
+**May 25**
+- [x] Project work 1.15
