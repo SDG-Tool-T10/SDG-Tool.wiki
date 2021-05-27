@@ -247,7 +247,15 @@ Our plans and scheduling is added here as well.
 ### 🎫 Sprint Planning
 
 **May 25**
-- [x] Project work 1.15
+- [x] Daily Standup 1.15
+- [x] Project work 2.00
 
 **May 26**
-- [ ] Project work 9.00
+- [x] Project work 9.00
+
+**May 27**
+- [x] Project work 10.00
+- [x] Daily Standup 1.15
+
+**May 28**
+- [x] Project work 9.00
