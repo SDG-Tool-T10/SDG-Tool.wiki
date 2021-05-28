@@ -259,3 +259,4 @@ Our plans and scheduling is added here as well.
 
 **May 28**
 - [x] Project work 9.00
+- [x] Client meeting Joeri Versluis 12.30
