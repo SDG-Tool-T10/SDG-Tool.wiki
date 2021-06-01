@@ -264,6 +264,7 @@ Our plans and scheduling is added here as well.
 **May 31**
 - [x] Project work 9.00
 
-**May 31**
-- [x] Project work 9.00
+**June 1**
+- [x] Project work 10.30
+- [x] Standup 13.15
 - [x] Agile 14.00
