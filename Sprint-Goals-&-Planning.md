@@ -268,3 +268,9 @@ Our plans and scheduling is added here as well.
 - [x] Project work 10.30
 - [x] Standup 13.15
 - [x] Agile 14.00
+
+**June 2**
+- [x] Project work 9.00
+
+**June 3**
+- [x] Project work 9.00
