@@ -274,3 +274,7 @@ Our plans and scheduling is added here as well.
 
 **June 3**
 - [x] Project work 9.00
+
+**June 4**
+- [x] Summative retrospective 10.30
+- [x] Block support 11.30
