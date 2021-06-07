@@ -278,3 +278,19 @@ Our plans and scheduling is added here as well.
 **June 4**
 - [x] Summative retrospective 10.30
 - [x] Block support 11.30
+
+## Sprint 7: Laravel Week 1 & 2
+
+### 👨‍🎓 Sprint Roles  
+* Team coach - Anne van Heeren
+* Tracker - Hao Guo
+* On-site customer 1 - Sanyi Zeke 
+* On-site customer 2 - Koen Hamstra
+* Developer - Quinten van Hoegee and Alex Doerfer
+
+### :triangular_flag_on_post: Sprint Goals     
+- [x] 1. All team members have finished at least 6 assignments from Framework Development 2.
+- [x] 2. The team has finished at least 3 high priority user stories.
+- [x] 3. Improve quality of existing code and other Technical Work.
+
+### 🎫 Sprint Planning
