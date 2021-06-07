@@ -284,12 +284,12 @@ Our plans and scheduling is added here as well.
 ### 👨‍🎓 Sprint Roles  
 * Team coach - Anne van Heeren
 * Tracker - Hao Guo
-* On-site customer 1 - Sanyi Zeke 
-* On-site customer 2 - Koen Hamstra
-* Developer - Quinten van Hoegee and Alex Doerfer
+* On-site customer 1 - Quinten van Hoegee
+* On-site customer 2 - Alex Doerfer
+* Developer - Sanyi Zeke and Koen Hamstra
 
 ### :triangular_flag_on_post: Sprint Goals     
-- [x] 1. All team members have finished at least 6 assignments from Framework Development 2.
+- [x] 1. All team members have finished at least over 250 points from Framework Development 2.
 - [x] 2. The team has finished at least 3 high priority user stories.
 - [x] 3. Improve quality of existing code and other Technical Work.
 
