@@ -297,3 +297,6 @@ Our plans and scheduling is added here as well.
 
 **June 7**
 - [x] Sprint planning
+
+**June 8**
+- [x] Stand-up
