@@ -291,7 +291,7 @@ Our plans and scheduling is added here as well.
 ### :triangular_flag_on_post: Sprint Goals     
 - [ ] 1. All team members have finished at least over 250 points from Framework Development 2.
 - [ ] 2. The team has finished all user stories.
-- [ ] 3. Improve quality of existing code and other Technical Work.
+- [ ] 3. Improve the quality of existing code and other Technical Work.
 
 ### 🎫 Sprint Planning
 
@@ -299,4 +299,7 @@ Our plans and scheduling is added here as well.
 - [x] Sprint planning
 
 **June 8**
+- [x] Stand-up
+
+**June 10**
 - [x] Stand-up
