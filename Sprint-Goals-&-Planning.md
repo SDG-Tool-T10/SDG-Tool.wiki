@@ -301,5 +301,18 @@ Our plans and scheduling is added here as well.
 **June 8**
 - [x] Stand-up
 
+**June 9**
+- [x] Project work
+
 **June 10**
 - [x] Stand-up
+
+**June 11**
+- [x] Project work
+
+**June 14**
+- [x] Project work
+
+**June 15**
+- [x] Project meeting
+- [x] Project work
