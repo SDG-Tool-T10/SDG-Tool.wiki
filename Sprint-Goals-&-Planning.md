@@ -296,23 +296,23 @@ Our plans and scheduling is added here as well.
 ### 🎫 Sprint Planning
 
 **June 7**
-- [x] Sprint planning
+- [x] Sprint planning 09:00
 
 **June 8**
-- [x] Stand-up
+- [x] Stand-up 13:15
 
 **June 9**
-- [x] Project work
+- [x] Project work 09:00
 
 **June 10**
-- [x] Stand-up
+- [x] Stand-up 13:15
 
 **June 11**
-- [x] Project work
+- [x] Project work 09:00
 
 **June 14**
-- [x] Project work
+- [x] Project work 09:00
+- [x] Agile 14:30
 
 **June 15**
-- [x] Project meeting
-- [x] Project work
+- [x] Project work 9:00
