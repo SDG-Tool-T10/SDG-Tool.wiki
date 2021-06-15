@@ -11,7 +11,7 @@ Our plans and scheduling is added here as well.
 
 ***
 
-## Sprint 1: Laravel Week 3 & 4  
+## Sprint 1: Laravel Week 1 & 2  
 ### 👨‍🎓 Sprint Roles  
 * Team coach - Koen Hamstra  
 * Tracker - Anne van Heeren  
@@ -25,7 +25,7 @@ Our plans and scheduling is added here as well.
 - [x] 3. I have offered my help to others in order for them to achieve goal #1  
 ***
 
-## Sprint 2: Laravel Week 5 & 6
+## Sprint 2: Laravel Week 1 & 2
 ### 👨‍🎓 Sprint Roles  
 * Team coach - Anne van Heeren  
 * Tracker - Quinten van Hoegee  
@@ -35,16 +35,16 @@ Our plans and scheduling is added here as well.
 
 ### :triangular_flag_on_post: Sprint Goals
 - [x] 1. As a team we have an elicitation plan  
-- [x] 2. As a team we have executed all elicitations and have taken good minutes of the results.    
-- [x] 3. As a team we have secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
-- [x] 4. As a team we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
-- [x] 5. As a team we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
+- [x] 2. As a team, we have executed all elicitations and have taken good minutes of the results.    
+- [x] 3. As a team, we have a secure and configured GitHub environment: issues / projects / milestones / clean Laravel project with branches for each team member  
+- [x] 4. As a team, we have an idea of the "ist" situation of the relevant business processes in and around the project so that we have insight into possible improvements and subconscious requirements  
+- [x] 5. As a team, we have made an inventory of all risks regarding the elicitation plan, the customer and the system  
 
 ### 🎫 Sprint Planning
 **March 8**
 - [x] Read the project description + watch the [video](https://learn.hz.nl/mod/page/view.php?id=237795) again  
 - [x] Check your filled in Sprint 0 Template  
-- [x] Set up a first meeting with your client (week 5)  
+- [x] Set up the first meeting with your client (week 5)  
 - [x] Plan an interview with your client for next week (week 6)  
 - [x] Make sure you understand the assessment of the [PWE](https://learn.hz.nl/course/view.php?id=17532#section-5) and [FPR1](https://learn.hz.nl/course/view.php?id=17532#section-7) courses  
 - [x] Get started on reading chapter 1 and 2 from the book  
@@ -63,7 +63,7 @@ Our plans and scheduling is added here as well.
 
 
 **March 10**  
-- [x] Must have read chapter 1 and 2 from the book by now!  
+- [x] Must have read chapters 1 and 2 from the book by now!  
 
 **March 11**    
 - [x] Standup 13:15 - 13:30 - with Jeffrey Sentjens  
@@ -140,9 +140,9 @@ Our plans and scheduling is added here as well.
 * Developer - Everyone
 
 ### :triangular_flag_on_post: Sprint Goals     
-- [x] 1. all teammembers have at least finished 2 assignments from Framework Development 2.
+- [x] 1. all team members have at least finished 2 assignments from Framework Development 2.
 - [x] 2. Improve quality of existing code and other Technical Work.
-- [x] 3. All teammembers made an effort to implement the feedback from the previous demo.
+- [x] 3. All team members made an effort to implement the feedback from the previous demo.
 
 ### 🎫 Sprint Planning
 
@@ -176,8 +176,8 @@ Our plans and scheduling is added here as well.
 
 ### :triangular_flag_on_post: Sprint Goals     
 - [x] 1. All team members have at least finished 2 more assignments from Framework Development 2.
-- [x] 2. Dicuss each role and their responsibilites amongst the team.
-- [x] 3. Clearly divide the project work and indivudal work for this Sprint.
+- [x] 2. Discuss each role and its responsibilities amongst the team.
+- [x] 3. Clearly divide the project work and individual work for this Sprint.
 
 ### 🎫 Sprint Planning
 
@@ -186,7 +186,7 @@ Our plans and scheduling is added here as well.
 
 **May 11**
 - [x] Lecture 10.30
-- [x] Projectwork after Lecture (if needed)
+- [x] Project work after Lecture (if needed)
 - [x] Daily Standup 13.15
 - [x] Individual work from 16.00
 - [x] Invite client for meeting to discuss application layout and other requirements
@@ -241,7 +241,7 @@ Our plans and scheduling is added here as well.
 
 ### :triangular_flag_on_post: Sprint Goals     
 - [x] 1. All team members have finished at least 6 assignments from Framework Development 2.
-- [x] 2. The team has finished at least 3 high priority user stories.
+- [x] 2. The team has finished at least 3 high-priority user stories.
 - [x] 3. Improve quality of existing code and other Technical Work.
 
 ### 🎫 Sprint Planning
