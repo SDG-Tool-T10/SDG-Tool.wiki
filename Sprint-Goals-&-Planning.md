@@ -78,7 +78,7 @@ Our plans and scheduling is added here as well.
 
 ***
  
-## Current👉 Sprint 3: Laravel Week 7 & 8
+## Sprint 3: Laravel Week 1 & 2
 ### 👨‍🎓 Sprint Roles  
 * Team coach - Quinten van Hoegee 
 * Tracker - Sanyi Zeke
@@ -96,7 +96,7 @@ Our plans and scheduling is added here as well.
 * 5.1. As On Site Customer, I have communicated well with the client
 * 5.2. As Tracker, I have organized a sprint planning meeting to make sure that the team knows what to do this sprint
 * 5.3. As Team Coach, I have organized daily standups AND at least 1 team building activity
-* 5.4 As Developer, I have made sure that the team achieved all the sprint goals. When I noticed that the team wouldn't be able to, I have notified the team of this so that the risk management planning could be used.
+* 5.4 As a Developer, I have made sure that the team achieved all the sprint goals. When I noticed that the team wouldn't be able to, I have notified the team of this so that the risk management planning could be used.
 
 ### 🎫 Sprint Planning
 **March 22**
@@ -141,7 +141,7 @@ Our plans and scheduling is added here as well.
 
 ### :triangular_flag_on_post: Sprint Goals     
 - [x] 1. all team members have at least finished 2 assignments from Framework Development 2.
-- [x] 2. Improve quality of existing code and other Technical Work.
+- [x] 2. Improve the quality of existing code and other Technical Work.
 - [x] 3. All team members made an effort to implement the feedback from the previous demo.
 
 ### 🎫 Sprint Planning
@@ -242,7 +242,7 @@ Our plans and scheduling is added here as well.
 ### :triangular_flag_on_post: Sprint Goals     
 - [x] 1. All team members have finished at least 6 assignments from Framework Development 2.
 - [x] 2. The team has finished at least 3 high-priority user stories.
-- [x] 3. Improve quality of existing code and other Technical Work.
+- [x] 3. Improve the quality of existing code and other Technical Work.
 
 ### 🎫 Sprint Planning
 
