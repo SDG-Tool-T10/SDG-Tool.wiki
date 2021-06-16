@@ -316,3 +316,6 @@ Our plans and scheduling is added here as well.
 
 **June 15**
 - [x] Project work 9:00
+
+**June 16**
+- [x] Project work 9:00
