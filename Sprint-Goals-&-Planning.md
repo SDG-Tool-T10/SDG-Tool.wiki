@@ -319,3 +319,9 @@ Our plans and scheduling is added here as well.
 
 **June 16**
 - [x] Project work 9:00
+
+**June 17**
+- [x] Project work 9:00
+
+**June 18**
+- [x] Retro 10:30
