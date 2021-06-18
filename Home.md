@@ -14,10 +14,14 @@ The purpose of this application is to give prospective students, already enrolle
 
 ***
 
-# Build with
-Something
+# Built with
+Laravel Framework
+Heroku 
 ***
 
 # Acknowledgements
-People
+Joeri Versluis 
+Loek van der Linde 
+Elio Tolhoek
+Daan de Waard
 ***
