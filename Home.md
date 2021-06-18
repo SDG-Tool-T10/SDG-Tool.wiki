@@ -1,7 +1,7 @@
 [![Up to Date](https://github.com/ikatyang/emoji-cheat-sheet/workflows/Up%20to%20Date/badge.svg)](https://github.com/Koreyoshi159/SDG-Tool)
 
 # The SDG-Tool
-"Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?"
+The purpose of this application is to give prospective students, already enrolled students, and other universities or organizations insights into how the HZ University of Applied Sciences, contributes towards the 17 Sustainable Development Goals (SDGs) created by the United Nations with the intent of bringing, "dignity, peace and prosperity for people and the planet, now and in the future. " Students will be able to create an online post with details about a project that contributes towards these goals thus making HZ sustainably oriented. 
 
 ***
 # Authors
